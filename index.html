@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Baking By Rissa</title>
+  <meta
+    name="description"
+    content="Fresh cookies, brownies, and sweet boxes made to order in Plantation, Florida."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700;800&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="#top" class="brand">
+        <span class="brand-mark">🍪</span>
+        <span class="brand-text">
+          <strong>Baking By Rissa</strong>
+          <small>Plantation, Florida</small>
+        </span>
+      </a>
+
+      <nav class="desktop-nav">
+        <a href="#menu">Menu</a>
+        <a href="#favorites">Favorites</a>
+        <a href="#about">About</a>
+        <a href="#policies">Policies</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-soft desktop-cta">Request Order</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <nav>
+        <a href="#menu">Menu</a>
+        <a href="#favorites">Favorites</a>
+        <a href="#about">About</a>
+        <a href="#policies">Policies</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+        <a href="#contact" class="btn btn-primary mobile-menu-cta">Request Order</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy card reveal">
+          <p class="eyebrow">Fresh • Sweet • Tasty</p>
+          <h1>A little cookie festival in every box.</h1>
+          <p class="hero-text">
+            Homemade cookies, brownies, and mixed dessert boxes made with love for
+            pickup and local delivery in Plantation.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary">Request Order</a>
+            <a href="#menu" class="btn btn-outline">See the Menu</a>
+          </div>
+
+          <div class="hero-pills">
+            <span>Made to order</span>
+            <span>Local delivery</span>
+            <span>Pickup available</span>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="hero-main-photo float-card">
+            <img
+              src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=1200&q=80"
+              alt="Fresh baked cookies stacked on a plate"
+            />
+            <div class="price-bubble">$10+ boxes</div>
+          </div>
+
+          <div class="hero-side-stack">
+            <article class="mini-card peach">
+              <span class="mini-label">Customer fave</span>
+              <h3>Brownie Box</h3>
+              <p>Rich, soft, and made fresh to order.</p>
+            </article>
+
+            <article class="mini-card pink">
+              <span class="mini-label">Made fresh</span>
+              <h3>Cookie Boxes</h3>
+              <p>Perfect for gifting or a sweet craving.</p>
+            </article>
+          </div>
+
+          <div class="cookie-orb orb-one"></div>
+          <div class="cookie-orb orb-two"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="favorites section" id="favorites">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Customer favorites</p>
+          <h2>Favorites people keep coming back for.</h2>
+        </div>
+
+        <div class="favorites-grid">
+          <article class="product-card reveal">
+            <div class="product-image">
+              <img
+                src="https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=1000&q=80"
+                alt="Chocolate chip cookies in a bakery box"
+              />
+            </div>
+            <div class="product-content">
+              <h3>Cookie Box</h3>
+              <p class="price">Starting at $10</p>
+              <p class="desc">Fresh-baked and ready to enjoy.</p>
+            </div>
+          </article>
+
+          <article class="product-card reveal">
+            <div class="product-image">
+              <img
+                src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=1000&q=80"
+                alt="Fudgy brownies stacked on a tray"
+              />
+            </div>
+            <div class="product-content">
+              <h3>Brownie Box</h3>
+              <p class="price">Starting at $10</p>
+              <p class="desc">Soft, rich, and chocolatey.</p>
+            </div>
+          </article>
+
+          <article class="product-card reveal featured-card">
+            <div class="featured-badge">Best for variety</div>
+            <div class="product-image">
+              <img
+                src="https://images.unsplash.com/photo-1519869325930-281384150729?auto=format&fit=crop&w=1000&q=80"
+                alt="Cookies and brownies arranged together in a dessert box"
+              />
+            </div>
+            <div class="product-content">
+              <h3>Cookies & Brownies Box</h3>
+              <p class="price">Starting at $22</p>
+              <p class="desc">A little bit of both.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu-preview section" id="menu">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Menu preview</p>
+          <h2>Cookies, brownies, and mixed boxes.</h2>
+        </div>
+
+        <div class="menu-tabs reveal">
+          <button class="tab-btn active" data-tab="cookies">Cookies</button>
+          <button class="tab-btn" data-tab="brownies">Brownies</button>
+          <button class="tab-btn" data-tab="mixed">Mixed Boxes</button>
+        </div>
+
+        <div class="tab-panels">
+          <div class="tab-panel active reveal" id="cookies">
+            <div class="menu-grid">
+              <article class="menu-item">
+                <img
+                  src="https://images.unsplash.com/photo-1495214783159-3503fd1b572d?auto=format&fit=crop&w=900&q=80"
+                  alt="Classic cookies"
+                />
+                <div>
+                  <h3>Cookie Box (3 ct)</h3>
+                  <p>$10.00</p>
+                </div>
+              </article>
+
+              <article class="menu-item">
+                <img
+                  src="https://images.unsplash.com/photo-1590080875515-8a3a8dc5735e?auto=format&fit=crop&w=900&q=80"
+                  alt="Cookie box with six cookies"
+                />
+                <div>
+                  <h3>Cookie Box (6 ct)</h3>
+                  <p>$18.00</p>
+                </div>
+              </article>
+
+              <article class="menu-item">
+                <img
+                  src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80"
+                  alt="Large cookie box"
+                />
+                <div>
+                  <h3>Cookie Box (12+ ct)</h3>
+                  <p>Starting at $32.00</p>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="tab-panel reveal" id="brownies">
+            <div class="menu-grid">
+              <article class="menu-item">
+                <img
+                  src="https://images.unsplash.com/photo-1564355808539-22fda35bed7e?auto=format&fit=crop&w=900&q=80"
+                  alt="Brownies in a small dessert box"
+                />
+                <div>
+                  <h3>Brownie Box (3 ct)</h3>
+                  <p>$10.00</p>
+                </div>
+              </article>
+
+              <article class="menu-item">
+                <img
+                  src="https://images.unsplash.com/photo-1586985289688-ca3cf47d3e6e?auto=format&fit=crop&w=900&q=80"
+                  alt="Six count brownie box"
+                />
+                <div>
+                  <h3>Brownie Box (6 ct)</h3>
+                  <p>$20.00</p>
+                </div>
+              </article>
+
+              <article class="menu-item">
+                <img
+                  src="https://images.unsplash.com/photo-1607920591413-4ec007e70023?auto=format&fit=crop&w=900&q=80"
+                  alt="Large brownie box"
+                />
+                <div>
+                  <h3>Brownie Box (9–12 ct)</h3>
+                  <p>$30.00+</p>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="tab-panel reveal" id="mixed">
+            <div class="menu-grid">
+              <article class="menu-item">
+                <img
+                  src="https://images.unsplash.com/photo-1515823662972-da6a2e4d3002?auto=format&fit=crop&w=900&q=80"
+                  alt="Mixed cookies and brownies"
+                />
+                <div>
+                  <h3>Cookie & Brownie Box (6 ct)</h3>
+                  <p>$22.00</p>
+                </div>
+              </article>
+
+              <article class="menu-item">
+                <img
+                  src="https://images.unsplash.com/photo-1541783245831-57d6fb0926d3?auto=format&fit=crop&w=900&q=80"
+                  alt="Mixed dessert assortment"
+                />
+                <div>
+                  <h3>Cookies & Brownies Box (12 ct)</h3>
+                  <p>$35.00</p>
+                </div>
+              </article>
+
+              <article class="menu-item">
+                <img
+                  src="https://images.unsplash.com/photo-1576618148400-f54bed99fcfd?auto=format&fit=crop&w=900&q=80"
+                  alt="Dessert party assortment"
+                />
+                <div>
+                  <h3>Custom Mixed Orders</h3>
+                  <p>Message for pricing</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-order section" id="about">
+      <div class="container about-grid">
+        <div class="about-copy card reveal">
+          <p class="eyebrow">About</p>
+          <h2>Fresh-baked sweets made with care.</h2>
+          <p>
+            Baking By Rissa is a home-based bakery creating cookies, brownies, and
+            mixed dessert boxes for sweet lovers who want something homemade and special.
+          </p>
+          <p>
+            Available on Mondays, Wednesdays, and Fridays, with pickup and local
+            delivery available.
+          </p>
+        </div>
+
+        <div class="order-steps card reveal">
+          <p class="eyebrow">How it works</p>
+          <h2>Simple order flow.</h2>
+
+          <div class="steps">
+            <div class="step">
+              <span>01</span>
+              <div>
+                <h3>Pick your box</h3>
+                <p>Choose cookies, brownies, or a mixed box.</p>
+              </div>
+            </div>
+
+            <div class="step">
+              <span>02</span>
+              <div>
+                <h3>Send your request</h3>
+                <p>Share what you want and the date you need it for.</p>
+              </div>
+            </div>
+
+            <div class="step">
+              <span>03</span>
+              <div>
+                <h3>Confirm payment</h3>
+                <p>Orders require upfront payment, with deposits for larger totals.</p>
+              </div>
+            </div>
+
+            <div class="step">
+              <span>04</span>
+              <div>
+                <h3>Pickup or delivery</h3>
+                <p>Get your order fresh on the scheduled date.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="policies section" id="policies">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Policies</p>
+          <h2>Order details</h2>
+        </div>
+
+        <div class="policy-grid">
+          <article class="policy-card reveal">
+            <h3>Lead Time</h3>
+            <p>Please order at least 2–6 days in advance.</p>
+          </article>
+
+          <article class="policy-card reveal">
+            <h3>Flavor Requests</h3>
+            <p>For 3 cookie flavors, place the order at least 1 week ahead.</p>
+          </article>
+
+          <article class="policy-card reveal">
+            <h3>Payment</h3>
+            <p>Orders require full payment upfront via digital payment.</p>
+          </article>
+
+          <article class="policy-card reveal">
+            <h3>Deposit</h3>
+            <p>A 50% non-refundable deposit is required for orders over $50.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Sweet spread</p>
+          <h2>Gallery</h2>
+        </div>
+
+        <div class="gallery-grid">
+          <div class="gallery-card large reveal">
+            <img
+              src="https://images.unsplash.com/photo-1550617931-e17a7b70dce2?auto=format&fit=crop&w=1200&q=80"
+              alt="Tray of cookies cooling in an oven setting"
+            />
+          </div>
+          <div class="gallery-card reveal">
+            <img
+              src="https://images.unsplash.com/photo-1519869325930-281384150729?auto=format&fit=crop&w=1000&q=80"
+              alt="Dessert box with brownies and cookies"
+            />
+          </div>
+          <div class="gallery-card reveal">
+            <img
+              src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?auto=format&fit=crop&w=1000&q=80"
+              alt="Close-up of stacked cookies"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="reviews section" id="reviews">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Reviews</p>
+          <h2>What customers are saying.</h2>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card reveal">
+            <div class="stars">★★★★★</div>
+            <p>
+              The brownies were rich, soft, and gone way too fast. Definitely ordering
+              again.
+            </p>
+            <strong>Happy customer</strong>
+          </article>
+
+          <article class="review-card reveal">
+            <div class="stars">★★★★★</div>
+            <p>
+              Everything looked cute, tasted fresh, and the ordering process felt easy.
+            </p>
+            <strong>Local order</strong>
+          </article>
+
+          <article class="review-card reveal">
+            <div class="stars">★★★★★</div>
+            <p>
+              Perfect for gifting. The mixed box was the best choice because we got a
+              bit of everything.
+            </p>
+            <strong>Repeat customer</strong>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-copy">
+            <p class="eyebrow">Order</p>
+            <h2>Ready to place a sweet order?</h2>
+            <p>
+              Send a message with your box choice, quantity, flavors if needed, and the
+              date you want it ready.
+            </p>
+          </div>
+
+          <div class="contact-actions">
+            <a href="#" class="btn btn-primary">Request Order</a>
+            <a href="#" class="btn btn-outline">Availability</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <div>
+        <h3>Baking By Rissa</h3>
+        <p>Fresh cookies, brownies, and mixed boxes in Plantation, Florida.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#menu">Menu</a>
+        <a href="#policies">Policies</a>
+        <a href="#contact">Order</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
